@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="test.CollectionsTest">
+        <methods>
+          <include name="collectionMthd"/>
+          <include name="mthd"/>
+          <include name="terdown"/>
+          <include name="setup"/>
+          <include name="aftrmthd"/>
+        </methods>
+      </class> <!-- test.CollectionsTest -->
+      <class name="test.CartTest">
+        <methods>
+          <include name="mthd"/>
+          <include name="terdown"/>
+          <include name="setup"/>
+          <include name="aftrmthd"/>
+          <include name="cartMthd"/>
+        </methods>
+      </class> <!-- test.CartTest -->
+      <class name="test.ShopAllProductsTest">
+        <methods>
+          <include name="mthd"/>
+          <include name="terdown"/>
+          <include name="setup"/>
+          <include name="aftrmthd"/>
+          <include name="allProductsMthd"/>
+        </methods>
+      </class> <!-- test.ShopAllProductsTest -->
+      <class name="test.CheckOutTest">
+        <methods>
+          <include name="checkoutMthd"/>
+          <include name="mthd"/>
+          <include name="terdown"/>
+          <include name="setup"/>
+          <include name="aftrmthd"/>
+        </methods>
+      </class> <!-- test.CheckOutTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

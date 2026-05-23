@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-05T14:14:52 IST" name="Suite" finished-at="2026-05-05T14:19:47 IST" duration-ms="295127">
+    <groups>
+    </groups>
+    <test started-at="2026-05-05T14:14:52 IST" name="Test" finished-at="2026-05-05T14:19:47 IST" duration-ms="295127">
+      <class name="test.ShopAllProductsTest">
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.ShopAllProductsTest@49438269]" started-at="2026-05-05T14:18:05 IST" name="mthd" finished-at="2026-05-05T14:18:05 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="allProductsMthd()[pri:3, instance:test.ShopAllProductsTest@49438269]" started-at="2026-05-05T14:18:05 IST" name="allProductsMthd" finished-at="2026-05-05T14:19:01 IST" duration-ms="55440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- allProductsMthd -->
+        <test-method is-config="true" signature="aftrmthd(org.testng.ITestResult)[pri:0, instance:test.ShopAllProductsTest@49438269]" started-at="2026-05-05T14:19:01 IST" name="aftrmthd" finished-at="2026-05-05T14:19:01 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=allProductsMthd status=SUCCESS method=ShopAllProductsTest.allProductsMthd()[pri:3, instance:test.ShopAllProductsTest@49438269] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftrmthd -->
+      </class> <!-- test.ShopAllProductsTest -->
+      <class name="test.CollectionsTest">
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.CollectionsTest@367ffa75]" started-at="2026-05-05T14:15:35 IST" name="mthd" finished-at="2026-05-05T14:15:35 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="collectionMthd()[pri:2, instance:test.CollectionsTest@367ffa75]" started-at="2026-05-05T14:15:35 IST" name="collectionMthd" finished-at="2026-05-05T14:18:05 IST" duration-ms="150060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- collectionMthd -->
+        <test-method is-config="true" signature="aftrmthd(org.testng.ITestResult)[pri:0, instance:test.CollectionsTest@367ffa75]" started-at="2026-05-05T14:18:05 IST" name="aftrmthd" finished-at="2026-05-05T14:18:05 IST" duration-ms="86" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=collectionMthd status=SUCCESS method=CollectionsTest.collectionMthd()[pri:2, instance:test.CollectionsTest@367ffa75] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftrmthd -->
+      </class> <!-- test.CollectionsTest -->
+      <class name="test.CheckOutTest">
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.CheckOutTest@1c1bbc4e]" started-at="2026-05-05T14:19:30 IST" name="mthd" finished-at="2026-05-05T14:19:30 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="checkoutMthd()[pri:5, instance:test.CheckOutTest@1c1bbc4e]" started-at="2026-05-05T14:19:30 IST" name="checkoutMthd" finished-at="2026-05-05T14:19:35 IST" duration-ms="5163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutMthd -->
+        <test-method is-config="true" signature="aftrmthd(org.testng.ITestResult)[pri:0, instance:test.CheckOutTest@1c1bbc4e]" started-at="2026-05-05T14:19:35 IST" name="aftrmthd" finished-at="2026-05-05T14:19:35 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutMthd status=SUCCESS method=CheckOutTest.checkoutMthd()[pri:5, instance:test.CheckOutTest@1c1bbc4e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftrmthd -->
+      </class> <!-- test.CheckOutTest -->
+      <class name="test.HomeTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.HomeTest@bcec361]" started-at="2026-05-05T14:14:52 IST" name="setup" finished-at="2026-05-05T14:15:29 IST" duration-ms="36957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.HomeTest@bcec361]" started-at="2026-05-05T14:15:30 IST" name="mthd" finished-at="2026-05-05T14:15:30 IST" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="homeMethod()[pri:1, instance:test.HomeTest@bcec361]" started-at="2026-05-05T14:15:30 IST" name="homeMethod" finished-at="2026-05-05T14:15:35 IST" duration-ms="4496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homeMethod -->
+        <test-method is-config="true" signature="aftrmthd(org.testng.ITestResult)[pri:0, instance:test.HomeTest@bcec361]" started-at="2026-05-05T14:15:35 IST" name="aftrmthd" finished-at="2026-05-05T14:15:35 IST" duration-ms="32" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=homeMethod status=SUCCESS method=HomeTest.homeMethod()[pri:1, instance:test.HomeTest@bcec361] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftrmthd -->
+        <test-method is-config="true" signature="terdown()[pri:0, instance:test.HomeTest@bcec361]" started-at="2026-05-05T14:19:35 IST" name="terdown" finished-at="2026-05-05T14:19:47 IST" duration-ms="12577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terdown -->
+      </class> <!-- test.HomeTest -->
+      <class name="test.CartTest">
+        <test-method is-config="true" signature="mthd()[pri:0, instance:test.CartTest@ba2f4ec]" started-at="2026-05-05T14:19:01 IST" name="mthd" finished-at="2026-05-05T14:19:01 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="cartMthd()[pri:4, instance:test.CartTest@ba2f4ec]" started-at="2026-05-05T14:19:01 IST" name="cartMthd" finished-at="2026-05-05T14:19:30 IST" duration-ms="28689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartMthd -->
+        <test-method is-config="true" signature="aftrmthd(org.testng.ITestResult)[pri:0, instance:test.CartTest@ba2f4ec]" started-at="2026-05-05T14:19:30 IST" name="aftrmthd" finished-at="2026-05-05T14:19:30 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartMthd status=SUCCESS method=CartTest.cartMthd()[pri:4, instance:test.CartTest@ba2f4ec] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftrmthd -->
+      </class> <!-- test.CartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
